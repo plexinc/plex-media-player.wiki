@@ -4,15 +4,15 @@ In order to merge your commits into our open source projects, we require you, as
 
 When you submit your PR, make sure that all your commits contains the following line in the commit message:
 
-`Plex-CLA-1.0-signed-off-by: Joe Smith <joe.smith@email.com>`
+`Plex-CLA-1.0-signed-off-by: [Full Legal Name] <my@email.com>`
 
 Use your real name; pseudonyms or anonymous contributions are not allowed.
 
-Additionally, if you submit a PR as a corporation, you need to agree to that agreement and also put the following line in the commit message:
+Additionally, if you submit a PR as a corporation, you need to agree to the Corporate Agreement and also put the following line in the commit message:
 
-`Plex-CLA-1.0-contributing-entity: Full Legal Name of Entity`
+`Plex-CLA-1.0-contributing-entity: [Full Legal Name of Entity]`
 
-For the `Plex-CLA-1.0-signed-off-by` field use a real name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
+For the `Plex-CLA-1.0-signed-off-by` field, use a real name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
 
 ## Individual agreement
 
