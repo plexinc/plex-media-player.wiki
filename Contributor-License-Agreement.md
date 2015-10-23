@@ -12,7 +12,7 @@ Additionally, if you submit a PR as a corporation, you need to agree to that agr
 
 `Plex-CLA-1.0-contributing-entity: Full Legal Name of Entity`
 
-Use a real name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
+For the `Plex-CLA-1.0-signed-off-by` field use a real name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
 
 ## Individual agreement
 
