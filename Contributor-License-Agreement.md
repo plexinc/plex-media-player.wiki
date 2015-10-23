@@ -1,20 +1,22 @@
 ## Plex Contributor License Agreement
 
-In order to merge your commits into our open source projects, we require you, as a contributor to agree to one of the following CLAs. We require this so that we can retain the copyright for our product and make necessary changes to the licensing in the future. We value your contribution and will try to make this as easy and painless as possible to agree to, which is why you don't have to sign/fax/mail something to us; we just require you to read the agreements and agree to them in the git commit message.
+In order to merge your commits into our open source projects, we require you, as a contributor to agree to one of the following CLAs. We require this so that we can retain the copyright for our product and make necessary changes to the licensing in the future. We value your contribution and will try to make this as easy and painless as possible to agree to, which is why you don't have to sign/fax/mail something to us; we just require you to read the relevant agreement and agree to it in the git commit message.
 
-When you submit your PR, make sure that all your commits contains the following line in the commit message:
+If you make a contribution as an individual, you must agree to the [Individual Agreement](#individual-agreement); if you make it on behalf of a corporation, you must instead agree to the [Corporate Agreement](#corporate-agreement).
+
+When you submit your PR, regardless of which CLA applies to your contribution, make sure that all of your commit messages contain the following line:
 
 `Plex-CLA-1.0-signed-off-by: [Full Legal Name] <my@email.com>`
 
-Use your real name; pseudonyms or anonymous contributions are not allowed.
+Use your full legal name; pseudonyms or anonymous contributions are not allowed.
 
-Additionally, if you submit a PR as a corporation, you need to agree to the Corporate Agreement and also put the following line in the commit message:
+Additionally, if you submit a PR on behalf of a corporation under the Corporate Agreement, your commit messages must also contain the following line:
 
 `Plex-CLA-1.0-contributing-entity: [Full Legal Name of Entity]`
 
-For the `Plex-CLA-1.0-signed-off-by` field, use a real name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
+For the `Plex-CLA-1.0-signed-off-by` field, use the full legal name of a natural person who is an authorized representative of the contributing entity; pseudonyms or anonymous contributions are not allowed.
 
-## Individual agreement
+## Individual Agreement
 
 **PLEX, INC. – OPEN SOURCE CONTRIBUTION LICENSE AGREEMENT (“Agreement”) v1.0**
 
@@ -40,7 +42,7 @@ You accept and agree to the following terms and conditions for Your present and 
 
 9. You understand and agree that this project and Your Contribution are public and that a record of the contribution, including all personal information that I submit with it, including my sign-off, may be stored by Plex indefinitely and may be redistributed to others. You understand and agree that Plex has no obligation to use any Contribution in any Plex project or product, and Plex may decline to accept Your Contributions or Plex may remove Your Contributions from Plex projects or products at any time without notice. You understand and agree that Plex is not and will not pay you any form of compensation, in currency, equity or otherwise, in exchange for Your Contributions or for Your assent to this Agreement. You understand and agree that you are independent of Plex and you are not, by entering into this Agreement or providing Your Contributions, becoming employed, hired as an independent contractor, or forming any other relationship with Plex relating to employment, compensation or ownership or involving any fiduciary obligation.
 
-## Corporate agreement
+## Corporate Agreement
 
 **PLEX, INC. – OPEN SOURCE CONTRIBUTION LICENSE AGREEMENT FOR CONTRIBUTING ENTITIES (SUCH AS CORPORATIONS) (“Agreement”) v1.0**
 
